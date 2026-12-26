@@ -1,0 +1,216 @@
+<!doctype html>
+<html class="blush-root" lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blushbook — Privacy Policy &amp; Terms of Use | XENOS LAB</title>
+  <meta name="description" content="Color original portraits with Blushbook by Xenos Lab. Read the privacy policy, terms of use and account deletion instructions. Blushbook 개인정보 처리방침, 이용약관 및 계정 삭제 안내.">
+  <meta name="theme-color" content="#fbf7fb">
+  <link rel="canonical" href="https://xenoslab.net/blushbook.html">
+  <link rel="alternate" hreflang="ko" href="https://xenoslab.net/blushbook.html?lang=ko">
+  <link rel="alternate" hreflang="en" href="https://xenoslab.net/blushbook.html?lang=en">
+  <link rel="icon" href="assets/blushbook-icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="blushbook.css">
+  <script>
+    (() => {
+      const query = new URLSearchParams(location.search).get('lang');
+      const lang = ['en', 'ko'].includes(query) ? query : (navigator.language.startsWith('ko') ? 'ko' : 'en');
+      document.documentElement.lang = lang;
+      document.documentElement.dataset.language = lang;
+      if (lang === 'ko') document.title = 'Blushbook — 개인정보 처리방침 및 이용약관 | XENOS LAB';
+      document.addEventListener('DOMContentLoaded', () => {
+        const locales = document.querySelectorAll('.blush-languages a');
+        function updateLinks() {
+          for (const item of locales) {
+            item.href = '?lang=' + item.hreflang + location.hash;
+            if (item.hreflang === lang) item.setAttribute('aria-current', 'page');
+          }
+        }
+        updateLinks();
+        window.addEventListener('hashchange', updateLinks);
+      });
+    })();
+  </script>
+</head>
+<body class="blush-page" id="top">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-text" href="index.html">XENOS LAB</a>
+      <nav class="blush-languages" aria-label="Language / 언어">
+        <a href="?lang=ko" hreflang="ko">한국어</a>
+        <a href="?lang=en" hreflang="en">English</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <section class="blush-intro">
+      <div>
+        <h1><img src="assets/blushbook-icon.png" class="blush-logo" width="68" height="68" alt="">Blushbook</h1>
+        <div lang="en">
+          <p class="blush-lead">A portrait in your colors</p>
+          <p>Try a different hair color or change the light in a character’s eyes. Tap a shape in Guided or paint with a brush in Free. Save favorite shades to use in your next portrait.</p>
+        </div>
+        <div lang="ko">
+          <p class="blush-lead">내 색으로 완성하는 주인공</p>
+          <p>머리색부터 눈동자에 맺힌 빛까지 직접 골라 보세요. Guided에서는 한 칸씩 눌러 색을 채우고 Free에서는 붓으로 자유롭게 그릴 수 있어요. 마음에 든 색은 저장해 두고 다른 도안에도 써 보세요.</p>
+        </div>
+      </div>
+      <div class="blush-portraits">
+        <img src="assets/blushbook-ian.jpg" width="336" height="448" alt="Ian">
+        <img src="assets/blushbook-ciel.jpg" width="336" height="448" alt="Ciel">
+        <img src="assets/blushbook-milo.jpg" width="336" height="448" alt="Milo">
+      </div>
+    </section>
+    <div class="blush-layout">
+      <nav class="blush-nav" aria-label="Blushbook">
+        <a href="#privacy"><span lang="en">Privacy Policy</span> <span lang="ko">개인정보 처리방침</span></a>
+        <a href="#terms"><span lang="en">Terms of Use</span> <span lang="ko">이용약관</span></a>
+        <a href="#deletion"><span lang="en">Delete account</span> <span lang="ko">계정 삭제</span></a>
+        <a href="#contact"><span lang="en">Support</span> <span lang="ko">문의</span></a>
+      </nav>
+      <div class="blush-docs">
+<article id="privacy">
+<h2><span lang="en">Privacy Policy</span> <span lang="ko">개인정보 처리방침</span></h2>
+<div lang="en">
+<h3>Guests and signed-in accounts</h3>
+<p>Xenos Lab processes the information needed for the features you choose in Blushbook so you can save and resume your artwork. Signing in is optional.</p>
+<p>Guest artwork, edit history, saved colors, coins and unlocked portraits stay in private app storage on this device. Signing in does not merge guest records with your account or automatically upload them. All profiles on the device share the language setting.</p>
+<h3>Sign-in and cross-device sync</h3>
+<p>When you sign in with Google or Apple, Firebase Authentication verifies your account. We use the sign-in provider, provider ID, Firebase account ID, email address and profile details supplied by the provider, authentication tokens and sign-in times to identify your account and keep you signed in. We also process IP addresses and user-agent information to prevent abuse. Xenos Lab does not receive your Google or Apple password.</p>
+<p>We link your Guided fills, Free brush and eraser strokes, edit history, recent and saved colors, tool sizes, coloring preferences, unlocked portraits, coin balance and save times to your account ID. These records sync across devices when you use the same sign-in provider and account.</p>
+<h3>Legal basis and service providers</h3>
+<p>Xenos Lab processes information needed to provide the services you request under Article 15(1)(4) of Korea’s Personal Information Protection Act. We retain records required by law under Article 15(1)(2).</p>
+<p>We use Google’s Firebase services for account authentication and storage of synced records. Cloud Firestore stores synced artwork, coin balances and other account data in its Seoul, South Korea region (asia-northeast3). Google lists its subprocessors and their roles at <a href="https://cloud.google.com/terms/subprocessors">https://cloud.google.com/terms/subprocessors</a>.</p>
+<h3>Transfer of authentication data to the United States</h3>
+<p>We use overseas processing and storage for sign-in and account management under Article 28-8(1)(3)(a) of Korea’s Personal Information Protection Act. When you sign in, refresh your session or manage your account, the sign-in information described above, your IP address and user-agent information travel over an encrypted connection to Google LLC in the United States. Firebase Authentication processes this data in the United States to verify accounts and prevent abuse.</p>
+<p>Firebase Authentication keeps IP address logs for a few weeks. It keeps other authentication data until account deletion and removes it from live systems and backups within 180 days after deletion starts. Contact the recipient at <a href="https://firebase.google.com/support/privacy/dpo">https://firebase.google.com/support/privacy/dpo</a>.</p>
+<p>To decline this transfer, use Blushbook as a guest. You can sign out to stop account sync or request deletion of stored account information. Guest records do not sync across devices.</p>
+<h3>Purchases and support</h3>
+<p>The App Store and Google Play process payments. Xenos Lab does not receive your card number or payment password. We use the store name, order or transaction ID, product, quantity, payment time and transaction status to credit coins, verify purchases and handle duplicate charges or refunds.</p>
+<p>We use the email address, message and attachments you send us to verify your identity, respond and resolve your request. We delete support records when the request is resolved unless the law requires retention.</p>
+</div>
+<div lang="ko">
+<h3>게스트와 로그인 계정</h3>
+<p>Xenos Lab은 Blushbook에서 채색 작업을 저장하고 이어 그릴 수 있도록 사용자가 선택한 기능에 필요한 정보를 처리합니다. 로그인은 선택 사항입니다.</p>
+<p>게스트로 그린 그림과 편집 기록, 저장한 색, 코인과 보유 도안은 이 기기의 앱 전용 공간에 보관합니다. 로그인해도 게스트 기록은 계정에 합치거나 자동으로 업로드하지 않습니다. 언어 설정은 기기에서 모든 사용자가 함께 씁니다.</p>
+<h3>로그인과 기기 간 동기화</h3>
+<p>Google 또는 Apple로 로그인하면 Firebase Authentication이 계정을 확인합니다. 로그인 제공자와 사용자 식별자, Firebase 계정 ID, 제공자가 전달하는 이메일 주소와 프로필 정보, 인증 토큰과 로그인 시각을 계정 식별과 로그인 유지에 사용합니다. 부정 접속을 막기 위해 IP 주소와 접속 환경 정보도 처리합니다. Xenos Lab은 Google 또는 Apple 계정의 비밀번호를 받지 않습니다.</p>
+<p>로그인한 계정의 Guided 채색 구역과 색, Free 붓질과 지우개 기록, 편집 내역, 최근 색과 저장한 색, 도구 크기와 채색 설정, 보유 도안, 코인 잔액과 저장 시각을 계정 ID에 연결해 기기 간에 동기화합니다. 같은 로그인 방식과 계정으로 다른 기기에서 이어 그릴 수 있습니다.</p>
+<h3>처리 근거와 위탁</h3>
+<p>Xenos Lab은 이용자가 요청한 서비스 제공과 계약 이행에 필요한 정보를 개인정보 보호법 제15조제1항제4호에 따라 처리합니다. 법령상 보존 의무가 있는 기록은 같은 항 제2호에 따라 보관합니다.</p>
+<p>계정 인증과 동기화 데이터 보관을 Google의 Firebase 서비스에 위탁합니다. 채색 기록과 코인 등 계정별 동기화 데이터의 저장 위치는 Cloud Firestore 대한민국 서울 리전(asia-northeast3)입니다. Google의 재위탁 업체와 담당 업무는 <a href="https://cloud.google.com/terms/subprocessors">https://cloud.google.com/terms/subprocessors</a> 에서 확인할 수 있습니다.</p>
+<h3>인증 정보의 국외 이전</h3>
+<p>로그인과 계정 관리에 필요한 국외 처리위탁과 보관의 근거는 개인정보 보호법 제28조의8제1항제3호가목입니다. 로그인하거나 인증을 갱신하고 계정을 관리할 때 위의 로그인 정보와 IP 주소, 접속 환경 정보를 암호화된 통신으로 미국의 Google LLC에 전송합니다. Firebase Authentication은 이 정보를 미국에서 처리해 계정을 인증하고 부정 사용을 방지합니다.</p>
+<p>인증 과정의 IP 주소 로그는 수 주간 보관합니다. 그 밖의 인증 정보는 계정 삭제 시까지 보관하며, 삭제 절차를 시작한 뒤 최대 180일 이내에 운영 시스템과 백업에서 삭제됩니다. 수신자에게 문의하려면 <a href="https://firebase.google.com/support/privacy/dpo">https://firebase.google.com/support/privacy/dpo</a> 를 이용해 주세요.</p>
+<p>이전을 원하지 않으면 로그인하지 않고 게스트로 사용할 수 있습니다. 로그인 중에는 로그아웃으로 계정 동기화를 중단하고 계정 삭제로 저장된 정보의 삭제를 요청할 수 있습니다. 게스트 기록은 다른 기기와 동기화되지 않습니다.</p>
+<h3>결제와 문의</h3>
+<p>App Store와 Google Play가 각 스토어의 결제를 처리합니다. Xenos Lab은 카드번호와 결제 비밀번호를 받지 않습니다. 코인 지급과 구매 확인, 중복 결제나 환불 처리에 필요한 스토어명, 주문 또는 거래 식별자, 상품, 수량, 결제 시각과 처리 상태를 사용합니다.</p>
+<p>문의할 때 보내는 이메일 주소와 내용, 첨부 자료는 본인 확인과 답변, 문제 해결에 사용합니다. 법정 보존 대상이 아닌 문의 기록은 처리가 끝나면 삭제합니다.</p>
+</div>
+<section id="deletion">
+<div lang="en">
+<h3>Account and data deletion</h3>
+<p>In Blushbook, open Settings, choose Delete account and confirm. When you are signed in, this deletes the account’s authentication data and synced records, along with its artwork, edit history, saved colors, unlocked portraits and remaining coins on this device. You may need to sign in again to verify your identity. As a guest, you delete only guest records on this device.</p>
+<p>If you cannot use the app, email <a href="mailto:ryuharang@naver.com">ryuharang@naver.com</a> with the subject “Delete my Blushbook account.” Include your sign-in provider and the email address needed to identify the account. Never send passwords or verification codes. After verifying ownership, we delete the account and its server records and confirm the result. Records kept only on your device must be removed there.</p>
+<p>Signing out or uninstalling the app leaves server records intact. Deletion does not affect other accounts, saved or shared image copies, or your Google or Apple account. Legally required records remain for their retention periods. Removal of authentication data from backups can take up to 180 days.</p>
+</div>
+<div lang="ko">
+<h3>계정과 기록 삭제</h3>
+<p>Blushbook 설정에서 ‘계정 삭제’를 누르고 확인하세요. 로그인한 상태에서는 해당 계정의 인증 정보와 동기화 기록, 이 기기에 저장된 해당 계정의 그림과 편집 내역, 저장한 색, 보유 도안과 남은 코인을 삭제합니다. 본인 확인을 위해 다시 로그인해야 할 수 있습니다. 게스트 상태에서는 이 기기의 게스트 기록만 삭제합니다.</p>
+<p>앱을 사용할 수 없다면 <a href="mailto:ryuharang@naver.com">ryuharang@naver.com</a> 으로 ‘Blushbook 계정 삭제’ 요청을 보내세요. 로그인 방식과 계정 확인에 필요한 이메일 주소를 알려 주세요. 비밀번호나 인증 코드는 보내지 마세요. 본인 확인 후 계정과 연결된 서버 기록을 삭제하고 결과를 안내합니다. 기기에만 있는 기록은 해당 기기에서 지울 수 있습니다.</p>
+<p>로그아웃과 앱 제거만으로는 서버 기록이 삭제되지 않습니다. 다른 계정과 이미 저장하거나 공유한 이미지 사본, Google 또는 Apple 계정 자체는 삭제 대상에 포함되지 않습니다. 계정 삭제 후에도 법정 보존 대상 기록은 정해진 기간 동안 남습니다. 인증 정보가 백업에서 삭제되는 데는 최대 180일이 걸립니다.</p>
+</div>
+</section>
+<div lang="en">
+<h3>Retention and destruction</h3>
+<p>Device records remain until you delete them or clear app data. Synced records remain until you delete the records or the account. Once a record is no longer needed, we promptly erase electronic files so they cannot be recovered.</p>
+<p>We keep records required by Korea’s consumer protection law on electronic commerce and Article 6 of its Enforcement Decree separately, restrict their use and destroy them after the required period. We keep records of contracts, cancellations, payments and delivery for five years, consumer complaints and disputes for three years, and advertising and representations for six months.</p>
+<h3>Exports and safeguards</h3>
+<p>When you export an image, you choose where to save or share it. Copies sent to other services are subject to their policies. We disclose personal information to third parties only with your consent or as authorized by law. We do not use coloring activity for ads or personalized tracking.</p>
+<p>We restrict access by account and encrypt information in transit. Sign out after using a shared device.</p>
+<h3>Your rights and privacy contact</h3>
+<p>You or your legal representative can contact us to request access, correction, deletion, restriction of processing or withdrawal of consent. We verify your identity or your representative’s authority and inform you of the outcome. In Korea you can also contact the Personal Information Infringement Report Center at 118 or the Personal Information Dispute Mediation Committee at 1833-6972.</p>
+<p>Privacy contact  Harang Kim · Xenos Lab<br>
+<a href="mailto:ryuharang@naver.com">ryuharang@naver.com</a><br>
+Effective December 26, 2026</p>
+</div>
+<div lang="ko">
+<h3>보관 기간과 파기</h3>
+<p>기기 기록은 해당 기록을 삭제하거나 앱 데이터를 지울 때까지, 계정에 동기화한 기록은 해당 기록이나 계정을 삭제할 때까지 보관합니다. 보관 목적이 끝나면 지체 없이 전자 파일을 복구할 수 없도록 삭제합니다.</p>
+<p>전자상거래 등에서의 소비자보호에 관한 법률과 같은 법 시행령 제6조에 따라 보존해야 하는 기록은 용도를 제한해 별도 보관한 뒤 파기합니다. 계약과 청약철회, 대금결제와 재화 등의 공급 기록은 각각 5년, 소비자 불만과 분쟁 처리 기록은 3년, 표시와 광고 기록은 6개월입니다.</p>
+<h3>내보내기와 안전조치</h3>
+<p>이미지를 내보낼 때 저장 위치나 공유할 서비스를 직접 선택합니다. 공유한 사본에는 해당 서비스의 방침이 적용됩니다. 법령에 근거가 있거나 이용자가 동의한 경우 외에는 개인정보를 제3자에게 제공하지 않습니다. 채색 내역을 광고나 맞춤형 추적에 사용하지 않습니다.</p>
+<p>계정별 접근 권한을 제한하고 전송 구간을 암호화합니다. 공용 기기에서는 사용 후 로그아웃해 주세요.</p>
+<h3>권리 행사와 문의</h3>
+<p>본인 또는 법정대리인은 아래 연락처로 열람, 정정, 삭제, 처리 정지와 동의 철회를 요청할 수 있습니다. 본인 또는 대리 권한을 확인하고 처리 결과를 안내합니다. 국내에서는 개인정보침해 신고센터(118) 또는 개인정보분쟁조정위원회(1833-6972)에도 도움을 요청할 수 있습니다.</p>
+<p>개인정보 보호 담당자  김하랑 · Xenos Lab<br>
+<a href="mailto:ryuharang@naver.com">ryuharang@naver.com</a><br>
+시행일  2026년 12월 26일</p>
+</div>
+</article>
+<article id="terms">
+<h2><span lang="en">Terms of Use</span> <span lang="ko">이용약관</span></h2>
+<div lang="en">
+<h3>Use of portraits</h3>
+<p>Blushbook is a personal coloring app by Xenos Lab. You can choose your own colors, save your finished artwork and share it for personal use. Completed portraits may not be used for commercial purposes.</p>
+<h3>Adding coins and unlocking portraits</h3>
+<p>You start with 100 gift coins. Each paid portrait costs 200 coins to unlock. Reopening a portrait costs no additional coins while its purchase record remains in your profile.</p>
+<p>Coins are for use in Blushbook. Packs contain 300, 500 or 1,000 coins. Check the quantity and final price on the App Store or Google Play purchase screen before you authorize payment.</p>
+<h3>Cancellations and refunds</h3>
+<p>For App Store purchases, request a refund at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. For Google Play, use your order history or <a href="https://support.google.com/googleplay/answer/15574897">https://support.google.com/googleplay/answer/15574897</a>. For duplicate charges or missing coins, email <a href="mailto:ryuharang@naver.com">ryuharang@naver.com</a> with the store name and order number.</p>
+<p>Applicable law and the store’s policy govern refunds. Under Korean e-commerce law, you generally have seven days to withdraw from a purchase after receiving the contract details. If delivery starts later, the period runs from that date. Statutory limits may apply once delivery of digital content begins and legal conditions are met. These limits exclude any undelivered portion of divisible content.</p>
+<p>If delivery differs from the description, advertising or contract, you may request cancellation within three months of delivery and within 30 days of when you knew or could have known of the difference. These terms do not limit your statutory consumer rights.</p>
+<h3>Accounts and changing devices</h3>
+<p>Guest and signed-in profiles have separate artwork, coins and unlocked portraits. Changing devices or clearing app data can erase guest progress. Signed-in records sync through the same account. Signing out returns you to guest mode and keeps synced records on the server.</p>
+<p>Connection problems or simultaneous edits on multiple devices can cause changes to be lost or overwritten. Check that your records have synced and export artwork you want to keep before switching devices.</p>
+<h3>Deleting an account</h3>
+<p>Confirm Delete account in Settings or email <a href="mailto:ryuharang@naver.com">ryuharang@naver.com</a> to request account deletion. The app cannot restore deleted artwork, edit history, saved colors, unlocked portraits or remaining coins. Delete guest records in Blushbook Settings on the device that holds them.</p>
+<p>Your Google or Apple account and exported images remain intact. Deletion does not automatically cancel a store purchase or request a refund. Your statutory refund rights remain in effect.</p>
+<h3>Contact</h3>
+<p>Operated by Xenos Lab<br>
+<a href="mailto:ryuharang@naver.com">ryuharang@naver.com</a><br>
+Effective December 26, 2026</p>
+</div>
+<div lang="ko">
+<h3>도안 이용</h3>
+<p>Blushbook은 Xenos Lab이 제공하는 개인용 컬러링 앱입니다. 원하는 색으로 도안을 채색하고 완성한 그림을 개인적으로 저장하거나 공유할 수 있습니다. 완성된 도안은 상업적으로 이용할 수 없습니다.</p>
+<h3>코인 충전과 도안 구매</h3>
+<p>처음 시작하면 100코인을 선물로 받습니다. 유료 도안은 한 장에 200코인입니다. 같은 기록에서 이미 구매한 도안을 다시 열 때 코인이 추가로 차감되지 않습니다.</p>
+<p>코인은 Blushbook 안에서 사용합니다. 충전 단위는 300코인, 500코인, 1,000코인입니다. 결제를 승인하기 전에 App Store 또는 Google Play 구매 화면에서 수량과 최종 가격을 확인하세요.</p>
+<h3>청약철회와 환불</h3>
+<p>App Store 결제는 <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> 에서, Google Play 결제는 주문 내역 또는 <a href="https://support.google.com/googleplay/answer/15574897">https://support.google.com/googleplay/answer/15574897</a> 에서 환불을 요청할 수 있습니다. 중복 결제나 코인 미지급은 스토어명과 주문 번호를 적어 <a href="mailto:ryuharang@naver.com">ryuharang@naver.com</a> 으로 문의해 주세요.</p>
+<p>환불은 관련 법령과 해당 스토어 정책에 따릅니다. 국내 전자상거래법상 청약철회 기간은 원칙적으로 계약 내용을 받은 날부터 7일입니다. 공급이 더 늦으면 공급이 시작된 날부터 계산합니다. 디지털 콘텐츠 제공이 시작되고 법정 요건을 갖춘 경우에는 철회가 제한될 수 있습니다. 나누어 제공할 수 있는 콘텐츠 중 아직 제공되지 않은 부분은 제외합니다.</p>
+<p>표시·광고 또는 계약과 다른 경우에는 공급받은 날부터 3개월 이내이면서 그 사실을 안 날 또는 알 수 있었던 날부터 30일 이내에 청약철회를 요청할 수 있습니다. 이 약관은 법령에 따른 소비자의 권리를 제한하지 않습니다.</p>
+<h3>계정과 기기 변경</h3>
+<p>게스트와 로그인 계정의 그림, 코인과 보유 도안은 서로 분리됩니다. 게스트 기록은 기기를 바꾸거나 앱 데이터를 지우면 잃을 수 있습니다. 로그인한 기록은 같은 계정에서 동기화합니다. 로그아웃하면 게스트로 돌아가며 서버에 저장된 기록은 유지됩니다.</p>
+<p>네트워크 연결이 끊기거나 여러 기기에서 동시에 수정하면 일부 작업이 저장되지 않거나 다른 작업으로 덮어쓰일 수 있습니다. 기기를 옮기기 전에 동기화를 확인하고 보관할 그림은 따로 내보내세요.</p>
+<h3>계정 삭제</h3>
+<p>설정의 ‘계정 삭제’에서 확인하거나 <a href="mailto:ryuharang@naver.com">ryuharang@naver.com</a> 으로 계정 삭제를 요청할 수 있습니다. 삭제한 그림, 편집 내역, 저장한 색, 보유 도안과 남은 코인은 앱에서 복구할 수 없습니다. 게스트 기록은 해당 기기의 Blushbook 설정에서 삭제합니다.</p>
+<p>Google 또는 Apple 계정과 이미 내보낸 이미지 사본은 남습니다. 계정을 삭제해도 스토어 구매가 자동으로 취소되거나 환불이 신청되지는 않습니다. 법령에 따른 환불 권리는 유지됩니다.</p>
+<h3>서비스 문의</h3>
+<p>운영자  Xenos Lab<br>
+<a href="mailto:ryuharang@naver.com">ryuharang@naver.com</a><br>
+시행일  2026년 12월 26일</p>
+</div>
+</article>
+        <section id="contact">
+          <h2><span lang="en">Support</span> <span lang="ko">문의</span></h2>
+          <p lang="en">For help with Blushbook or an account deletion request, email Xenos Lab. Please leave out passwords and payment details.</p>
+          <p lang="ko">Blushbook 이용 문의나 계정 삭제 요청은 아래 이메일로 보내 주세요. 비밀번호와 결제 정보는 보내지 마세요.</p>
+          <p><a href="mailto:ryuharang@naver.com?subject=Blushbook">ryuharang@naver.com</a></p>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 XENOS LAB</p>
+      <div class="footer-links">
+        <a href="index.html"><span lang="en">All apps</span> <span lang="ko">전체 앱</span></a>
+        <a href="#top"><span lang="en">Back to top</span> <span lang="ko">맨 위로</span></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
