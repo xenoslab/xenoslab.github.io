@@ -95,22 +95,22 @@
 </div>
 <div lang="ko">
 <h3>게스트와 로그인 계정</h3>
-<p>Xenos Lab은 Brush &amp; Blush에서 채색 작업을 저장하고 이어 그릴 수 있도록 사용자가 선택한 기능에 필요한 정보를 처리합니다. 로그인은 선택 사항입니다.</p>
+<p>제노스랩은 Brush &amp; Blush에서 채색 작업을 저장하고 이어 그릴 수 있도록 사용자가 선택한 기능에 필요한 정보를 처리합니다. 로그인은 선택 사항입니다.</p>
 <p>Brush &amp; Blush는 만 13세 이상이 이용할 수 있습니다. 지역 법령에 따라 개인정보 처리에 법정대리인의 동의가 필요한 경우 해당 기능을 이용하기 전에 동의와 확인이 필요합니다. 한국에서는 만 14세 미만 아동의 개인정보를 동의에 근거해 처리하는 경우에 적용됩니다.</p>
 <p>게스트로 그린 그림과 편집 기록, 저장한 색, 코인과 보유 도안은 이 기기의 앱 전용 공간에 보관합니다. 로그인해도 게스트 기록은 계정에 합치거나 자동으로 업로드하지 않습니다. 언어 설정은 기기에서 모든 사용자가 함께 씁니다.</p>
 <h3>로그인과 기기 간 동기화</h3>
-<p>Google로 로그인하면 Firebase Authentication이 계정을 확인합니다. 로그인 제공자와 사용자 식별자, Firebase 계정 ID, 제공자가 전달하는 이메일 주소와 프로필 정보, 인증 토큰과 로그인 시각을 계정 식별과 로그인 유지에 사용합니다. 부정 접속을 막기 위해 IP 주소와 접속 환경 정보도 처리합니다. Xenos Lab은 Google 계정의 비밀번호를 받지 않습니다.</p>
+<p>Google로 로그인하면 Firebase Authentication이 계정을 확인합니다. 로그인 제공자와 사용자 식별자, Firebase 계정 ID, 제공자가 전달하는 이메일 주소와 프로필 정보, 인증 토큰과 로그인 시각을 계정 식별과 로그인 유지에 사용합니다. 부정 접속을 막기 위해 IP 주소와 접속 환경 정보도 처리합니다. 제노스랩은 Google 계정의 비밀번호를 받지 않습니다.</p>
 <p>Google 로그인 시 Google은 인증과 부정 사용 방지를 위해 계정 정보와 IP 주소로 추정한 대략적인 위치를 처리할 수 있습니다. Google 로그인 소프트웨어의 개인정보 공개 내역에는 이름, 이메일 주소, 전화번호 등 계정 정보와 서비스 분석용 사용자·기기 식별자 및 사용 정보가 포함됩니다. Brush &amp; Blush에서 전화번호를 입력하거나 기기 위치 권한을 허용할 필요는 없습니다. Firebase는 서비스 품질을 분석하기 위해 계정에 연결하지 않는 기술 진단 정보를 처리합니다.</p>
 <p>로그인한 계정의 Guided 채색 구역과 색, Free 붓질과 지우개 기록, 편집 내역, 최근 색과 저장한 색, 도구 크기와 채색 설정, 보유 도안, 코인 잔액과 저장 시각을 계정 ID에 연결해 기기 간에 동기화합니다. 같은 로그인 방식과 계정으로 다른 기기에서 이어 그릴 수 있습니다.</p>
 <h3>처리 근거와 위탁</h3>
-<p>Xenos Lab은 이용자가 요청한 서비스 제공과 계약 이행에 필요한 정보를 개인정보 보호법 제15조제1항제4호에 따라 처리합니다. 법령상 보존 의무가 있는 기록은 같은 항 제2호에 따라 보관합니다.</p>
+<p>제노스랩은 이용자가 요청한 서비스 제공과 계약 이행에 필요한 정보를 개인정보 보호법 제15조제1항제4호에 따라 처리합니다. 법령상 보존 의무가 있는 기록은 같은 항 제2호에 따라 보관합니다.</p>
 <p>계정 인증과 동기화 데이터 보관을 Google의 Firebase 서비스에 위탁합니다. 채색 기록과 코인 등 계정별 동기화 데이터의 저장 위치는 Cloud Firestore 대한민국 서울 리전(asia-northeast3)입니다. Google의 재위탁 업체와 담당 업무는 <a href="https://cloud.google.com/terms/subprocessors">https://cloud.google.com/terms/subprocessors</a> 에서 확인할 수 있습니다.</p>
 <h3>인증 정보의 국외 이전</h3>
 <p>로그인과 계정 관리에 필요한 국외 처리위탁과 보관의 근거는 개인정보 보호법 제28조의8제1항제3호가목입니다. 로그인하거나 인증을 갱신하고 계정을 관리할 때 위의 로그인 정보와 IP 주소, 접속 환경 정보를 암호화된 통신으로 미국의 Google LLC에 전송합니다. Firebase Authentication은 이 정보를 미국에서 처리해 계정을 인증하고 부정 사용을 방지합니다.</p>
 <p>인증 과정의 IP 주소 로그는 수 주간 보관합니다. 그 밖의 인증 정보는 계정 삭제 시까지 보관하며, 삭제 절차를 시작한 뒤 최대 180일 이내에 운영 시스템과 백업에서 삭제됩니다. 수신자에게 문의하려면 <a href="https://firebase.google.com/support/privacy/dpo">https://firebase.google.com/support/privacy/dpo</a> 를 이용해 주세요.</p>
 <p>이전을 원하지 않으면 로그인하지 않고 게스트로 사용할 수 있습니다. 로그인 중에는 로그아웃으로 계정 동기화를 중단하고 계정 삭제로 저장된 정보의 삭제를 요청할 수 있습니다. 게스트 기록은 다른 기기와 동기화되지 않습니다.</p>
 <h3>결제와 문의</h3>
-<p>Google Play가 코인 결제를 처리합니다. Xenos Lab은 카드번호와 결제 비밀번호를 받지 않습니다. 코인을 지급하고 구매를 확인하기 위해 상품, 수량, 구매 상태와 구매 토큰을 처리합니다. 중복 결제나 환불 문의를 처리할 때는 주문 번호와 결제 내역을 확인할 수 있습니다.</p>
+<p>Google Play가 코인 결제를 처리합니다. 제노스랩은 카드번호와 결제 비밀번호를 받지 않습니다. 코인을 지급하고 구매를 확인하기 위해 상품, 수량, 구매 상태와 구매 토큰을 처리합니다. 중복 결제나 환불 문의를 처리할 때는 주문 번호와 결제 내역을 확인할 수 있습니다.</p>
 <p>구매를 해당 프로필에 연결하기 위해 무작위로 만든 프로필별 식별자를 Google Play에 보냅니다. 이 식별자에 이름이나 이메일 주소는 들어가지 않습니다. 중복 지급을 막기 위해 프로필 식별자, 구매 토큰의 해시로 만든 거래 식별자와 거래별 지급 코인 수를 저장합니다. 로그인한 프로필의 기록은 계정에 연결해 동기화하며 게스트 기록은 이 기기에만 저장합니다. 구매 토큰 원문은 동기화하지 않습니다.</p>
 <p>문의할 때 보내는 이메일 주소와 내용, 첨부 자료는 본인 확인과 답변, 문제 해결에 사용합니다. 법정 보존 대상이 아닌 문의 기록은 처리가 끝나면 삭제합니다.</p>
 </div>
@@ -118,13 +118,13 @@
 <div lang="en">
 <h3>Account and data deletion</h3>
 <p>In Brush &amp; Blush, open Settings, choose Delete account and confirm. When you are signed in, this deletes the account’s authentication data and synced records, along with its artwork, edit history, saved colors, unlocked portraits and remaining coins on this device. You may need to sign in again to verify your identity. As a guest, you delete only guest records on this device.</p>
-<p>If you cannot use the app, email <a href="mailto:ryuharang@naver.com">ryuharang@naver.com</a> with the subject “Delete my Brush &amp; Blush account.” Include the email address of the Google account you used to sign in. Never send passwords or verification codes. After verifying ownership, we delete the account and its server records and confirm the result. Records kept only on your device must be removed there.</p>
+<p>If you cannot use the app, email <a href="mailto:xenoslab@outlook.com">xenoslab@outlook.com</a> with the subject “Delete my Brush &amp; Blush account.” Include the email address of the Google account you used to sign in. Never send passwords or verification codes. After verifying ownership, we delete the account and its server records and confirm the result. Records kept only on your device must be removed there.</p>
 <p>Signing out or uninstalling the app leaves server records intact. Deletion does not affect other accounts, saved or shared image copies, or your Google account. Legally required records remain for their retention periods. Removal of authentication data from backups can take up to 180 days.</p>
 </div>
 <div lang="ko">
 <h3>계정과 기록 삭제</h3>
 <p>Brush &amp; Blush 설정에서 ‘계정 삭제’를 누르고 확인하세요. 로그인한 상태에서는 해당 계정의 인증 정보와 동기화 기록, 이 기기에 저장된 해당 계정의 그림과 편집 내역, 저장한 색, 보유 도안과 남은 코인을 삭제합니다. 본인 확인을 위해 다시 로그인해야 할 수 있습니다. 게스트 상태에서는 이 기기의 게스트 기록만 삭제합니다.</p>
-<p>앱을 사용할 수 없다면 <a href="mailto:ryuharang@naver.com">ryuharang@naver.com</a> 으로 ‘Brush &amp; Blush 계정 삭제’ 요청을 보내세요. 로그인한 Google 계정의 이메일 주소를 알려 주세요. 비밀번호나 인증 코드는 보내지 마세요. 본인 확인 후 계정과 연결된 서버 기록을 삭제하고 결과를 안내합니다. 기기에만 있는 기록은 해당 기기에서 지울 수 있습니다.</p>
+<p>앱을 사용할 수 없다면 <a href="mailto:xenoslab@outlook.com">xenoslab@outlook.com</a>으로 ‘Brush &amp; Blush 계정 삭제’ 요청을 보내세요. 로그인한 Google 계정의 이메일 주소를 알려 주세요. 비밀번호나 인증 코드는 보내지 마세요. 본인 확인 후 계정과 연결된 서버 기록을 삭제하고 결과를 안내합니다. 기기에만 있는 기록은 해당 기기에서 지울 수 있습니다.</p>
 <p>로그아웃과 앱 제거만으로는 서버 기록이 삭제되지 않습니다. 다른 계정과 이미 저장하거나 공유한 이미지 사본, Google 계정 자체는 삭제 대상에 포함되지 않습니다. 계정 삭제 후에도 법정 보존 대상 기록은 정해진 기간 동안 남습니다. 인증 정보가 백업에서 삭제되는 데는 최대 180일이 걸립니다.</p>
 </div>
 </section>
@@ -137,8 +137,8 @@
 <p>We restrict access by account and encrypt information in transit. Sign out after using a shared device.</p>
 <h3>Your rights and privacy contact</h3>
 <p>You or your legal representative can contact us to request access, correction, deletion, restriction of processing or withdrawal of consent. We verify your identity or your representative’s authority and inform you of the outcome. In Korea you can also contact the Personal Information Infringement Report Center at 118 or the Personal Information Dispute Mediation Committee at 1833-6972.</p>
-<p>Privacy contact  Harang Kim · Xenos Lab<br>
-<a href="mailto:ryuharang@naver.com">ryuharang@naver.com</a><br>
+<p>Privacy contact  Xenos Lab<br>
+<a href="mailto:xenoslab@outlook.com">xenoslab@outlook.com</a><br>
 Effective December 27, 2026</p>
 </div>
 <div lang="ko">
@@ -150,8 +150,8 @@ Effective December 27, 2026</p>
 <p>계정별 접근 권한을 제한하고 전송 구간을 암호화합니다. 공용 기기에서는 사용 후 로그아웃해 주세요.</p>
 <h3>권리 행사와 문의</h3>
 <p>본인 또는 법정대리인은 아래 연락처로 열람, 정정, 삭제, 처리 정지와 동의 철회를 요청할 수 있습니다. 본인 또는 대리 권한을 확인하고 처리 결과를 안내합니다. 국내에서는 개인정보침해 신고센터(118) 또는 개인정보분쟁조정위원회(1833-6972)에도 도움을 요청할 수 있습니다.</p>
-<p>개인정보 보호 담당자  김하랑 · Xenos Lab<br>
-<a href="mailto:ryuharang@naver.com">ryuharang@naver.com</a><br>
+<p>개인정보 보호 담당자  제노스랩<br>
+<a href="mailto:xenoslab@outlook.com">xenoslab@outlook.com</a><br>
 시행일  2026년 12월 27일</p>
 </div>
 </article>
@@ -166,41 +166,41 @@ Effective December 27, 2026</p>
 <p>Coins are for use in Brush &amp; Blush. Packs contain 300, 500 or 1,000 coins. Check the quantity and final price on the Google Play purchase screen before you authorize payment.</p>
 <p>Purchased coins do not expire. Coins go to the profile you use at checkout. Guest coins and unlocked portraits do not transfer to a signed-in account. Deleting the app or your guest records can permanently erase them. To use your purchases on multiple devices, sign in before buying coins.</p>
 <h3>Cancellations and refunds</h3>
-<p>To request a refund for a Google Play purchase, visit <a href="https://support.google.com/googleplay/answer/15574897">https://support.google.com/googleplay/answer/15574897</a>. If you cannot find the purchase there, find the order in your order history on the Google Play website and choose Report a problem. For duplicate charges or missing coins, email <a href="mailto:ryuharang@naver.com">ryuharang@naver.com</a> with your order number.</p>
+<p>To request a refund for a Google Play purchase, visit <a href="https://support.google.com/googleplay/answer/15574897">https://support.google.com/googleplay/answer/15574897</a>. If you cannot find the purchase there, find the order in your order history on the Google Play website and choose Report a problem. For duplicate charges or missing coins, email <a href="mailto:xenoslab@outlook.com">xenoslab@outlook.com</a> with your order number.</p>
 <p>Applicable law and Google Play policies govern refunds. Under Korean e-commerce law, you generally have seven days to withdraw from a purchase after receiving the contract details. If delivery starts later, the period runs from that date. Statutory limits may apply once delivery of digital content begins and legal conditions are met. These limits exclude any undelivered portion of divisible content.</p>
 <p>If delivery differs from the description, advertising or contract, you may request cancellation within three months of delivery and within 30 days of when you knew or could have known of the difference. These terms do not limit your statutory consumer rights.</p>
 <h3>Accounts and changing devices</h3>
 <p>Guest and signed-in profiles have separate artwork, coins and unlocked portraits. Changing devices or clearing app data can erase guest progress. Signed-in records sync through the same account. Signing out returns you to guest mode and keeps synced records on the server.</p>
 <p>Connection problems or simultaneous edits on multiple devices can cause changes to be lost or overwritten. Check that your records have synced and export artwork you want to keep before switching devices.</p>
 <h3>Deleting an account</h3>
-<p>Confirm Delete account in Settings or email <a href="mailto:ryuharang@naver.com">ryuharang@naver.com</a> to request account deletion. The app cannot restore deleted artwork, edit history, saved colors, unlocked portraits or remaining coins. Delete guest records in Brush &amp; Blush Settings on the device that holds them.</p>
+<p>Confirm Delete account in Settings or email <a href="mailto:xenoslab@outlook.com">xenoslab@outlook.com</a> to request account deletion. The app cannot restore deleted artwork, edit history, saved colors, unlocked portraits or remaining coins. Delete guest records in Brush &amp; Blush Settings on the device that holds them.</p>
 <p>Your Google account and exported images remain intact. Deletion does not automatically cancel a Google Play purchase or request a refund. Your statutory refund rights remain in effect.</p>
 <h3>Contact</h3>
 <p>Operated by Xenos Lab<br>
-<a href="mailto:ryuharang@naver.com">ryuharang@naver.com</a><br>
+<a href="mailto:xenoslab@outlook.com">xenoslab@outlook.com</a><br>
 Effective December 27, 2026</p>
 </div>
 <div lang="ko">
 <h3>도안 이용</h3>
-<p>Brush &amp; Blush는 Xenos Lab이 제공하는 개인용 컬러링 앱입니다. 원하는 색으로 도안을 채색하고 완성한 그림을 개인적으로 저장하거나 공유할 수 있습니다. 완성된 도안은 상업적으로 이용할 수 없습니다.</p>
+<p>Brush &amp; Blush는 제노스랩이 제공하는 개인용 컬러링 앱입니다. 원하는 색으로 도안을 채색하고 완성한 그림을 개인적으로 저장하거나 공유할 수 있습니다. 완성된 도안은 상업적으로 이용할 수 없습니다.</p>
 <p>만 13세 이상부터 이용할 수 있습니다. 미성년자는 거주 지역의 법령에 따라 법정대리인의 동의가 필요한 경우 앱 이용이나 유료 구입 전에 동의를 받아야 합니다. 필요한 동의 없이 체결한 계약은 관련 법령에 따라 미성년자나 법정대리인이 취소할 수 있습니다.</p>
 <h3>코인 충전과 도안 구매</h3>
 <p>처음 시작하면 100코인을 선물로 받습니다. 유료 도안은 한 장에 200코인입니다. 같은 기록에서 이미 구매한 도안을 다시 열 때 코인이 추가로 차감되지 않습니다.</p>
 <p>코인은 Brush &amp; Blush 안에서 사용합니다. 충전 단위는 300코인, 500코인, 1,000코인입니다. 결제를 승인하기 전에 Google Play 구매 화면에서 수량과 최종 가격을 확인하세요.</p>
 <p>유료로 구입한 코인에는 유효기간이 없습니다. 코인은 결제할 때 선택한 프로필에 지급됩니다. 게스트로 구입한 코인과 보유 도안은 로그인 계정으로 옮겨지지 않습니다. 앱을 삭제하거나 게스트 기록을 지우면 복구할 수 없으므로 여러 기기에서 이용하려면 구입 전에 로그인해 주세요.</p>
 <h3>청약철회와 환불</h3>
-<p>Google Play에서 구입한 코인은 <a href="https://support.google.com/googleplay/answer/15574897">https://support.google.com/googleplay/answer/15574897</a> 에서 환불을 요청할 수 있습니다. 해당 구매 내역이 보이지 않으면 Google Play 웹사이트의 주문 내역에서 해당 주문을 찾아 문제를 신고해 주세요. 중복 결제나 코인 미지급은 주문 번호를 적어 <a href="mailto:ryuharang@naver.com">ryuharang@naver.com</a> 으로 문의해 주세요.</p>
+<p>Google Play에서 구입한 코인은 <a href="https://support.google.com/googleplay/answer/15574897">https://support.google.com/googleplay/answer/15574897</a> 에서 환불을 요청할 수 있습니다. 해당 구매 내역이 보이지 않으면 Google Play 웹사이트의 주문 내역에서 해당 주문을 찾아 문제를 신고해 주세요. 중복 결제나 코인 미지급은 주문 번호를 적어 <a href="mailto:xenoslab@outlook.com">xenoslab@outlook.com</a>으로 문의해 주세요.</p>
 <p>환불은 관련 법령과 Google Play 정책에 따릅니다. 국내 전자상거래법상 청약철회 기간은 원칙적으로 계약 내용을 받은 날부터 7일입니다. 공급이 더 늦으면 공급이 시작된 날부터 계산합니다. 디지털 콘텐츠 제공이 시작되고 법정 요건을 갖춘 경우에는 철회가 제한될 수 있습니다. 나누어 제공할 수 있는 콘텐츠 중 아직 제공되지 않은 부분은 제외합니다.</p>
 <p>표시·광고 또는 계약과 다른 경우에는 공급받은 날부터 3개월 이내이면서 그 사실을 안 날 또는 알 수 있었던 날부터 30일 이내에 청약철회를 요청할 수 있습니다. 이 약관은 법령에 따른 소비자의 권리를 제한하지 않습니다.</p>
 <h3>계정과 기기 변경</h3>
 <p>게스트와 로그인 계정의 그림, 코인과 보유 도안은 서로 분리됩니다. 게스트 기록은 기기를 바꾸거나 앱 데이터를 지우면 잃을 수 있습니다. 로그인한 기록은 같은 계정에서 동기화합니다. 로그아웃하면 게스트로 돌아가며 서버에 저장된 기록은 유지됩니다.</p>
 <p>네트워크 연결이 끊기거나 여러 기기에서 동시에 수정하면 일부 작업이 저장되지 않거나 다른 작업으로 덮어쓰일 수 있습니다. 기기를 옮기기 전에 동기화를 확인하고 보관할 그림은 따로 내보내세요.</p>
 <h3>계정 삭제</h3>
-<p>설정의 ‘계정 삭제’에서 확인하거나 <a href="mailto:ryuharang@naver.com">ryuharang@naver.com</a> 으로 계정 삭제를 요청할 수 있습니다. 삭제한 그림, 편집 내역, 저장한 색, 보유 도안과 남은 코인은 앱에서 복구할 수 없습니다. 게스트 기록은 해당 기기의 Brush &amp; Blush 설정에서 삭제합니다.</p>
+<p>설정의 ‘계정 삭제’에서 확인하거나 <a href="mailto:xenoslab@outlook.com">xenoslab@outlook.com</a>으로 계정 삭제를 요청할 수 있습니다. 삭제한 그림, 편집 내역, 저장한 색, 보유 도안과 남은 코인은 앱에서 복구할 수 없습니다. 게스트 기록은 해당 기기의 Brush &amp; Blush 설정에서 삭제합니다.</p>
 <p>Google 계정과 이미 내보낸 이미지 사본은 남습니다. 계정을 삭제해도 Google Play 구매가 자동으로 취소되거나 환불이 신청되지는 않습니다. 법령에 따른 환불 권리는 유지됩니다.</p>
 <h3>서비스 문의</h3>
-<p>운영자  Xenos Lab<br>
-<a href="mailto:ryuharang@naver.com">ryuharang@naver.com</a><br>
+<p>운영자  제노스랩<br>
+<a href="mailto:xenoslab@outlook.com">xenoslab@outlook.com</a><br>
 시행일  2026년 12월 27일</p>
 </div>
 </article>
@@ -208,7 +208,7 @@ Effective December 27, 2026</p>
           <h2><span lang="en">Support</span> <span lang="ko">문의</span></h2>
           <p lang="en">For help with Brush &amp; Blush or an account deletion request, email Xenos Lab. Please leave out passwords and payment details.</p>
           <p lang="ko">Brush &amp; Blush 이용 문의나 계정 삭제 요청은 아래 이메일로 보내 주세요. 비밀번호와 결제 정보는 보내지 마세요.</p>
-          <p><a href="mailto:ryuharang@naver.com?subject=Brush%20%26%20Blush">ryuharang@naver.com</a></p>
+          <p><a href="mailto:xenoslab@outlook.com?subject=Brush%20%26%20Blush">xenoslab@outlook.com</a></p>
         </section>
       </div>
     </div>
